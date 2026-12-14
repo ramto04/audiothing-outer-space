@@ -66,3 +66,4 @@ Each head sets a different delay tap on the virtual reel, so switching heads cha
 Audiothing Outer Space is a plugin by AudioThing. Windows and VST are trademarks of their respective owners. This page covers the Windows 10/11 build only.
 
 <!-- m:2eb341cf5a -->
+
